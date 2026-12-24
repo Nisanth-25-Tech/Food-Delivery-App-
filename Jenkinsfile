@@ -1,4 +1,3 @@
-```groovy
 pipeline {
 
     // Run on a Windows Jenkins agent
@@ -136,4 +135,3 @@ pipeline {
         }
     }
 }
-```
